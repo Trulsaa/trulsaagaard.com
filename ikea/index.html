@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hybelkjøkken med IKEA KNOXHULT</title>
+<style>
+  :root {
+    --tekst: #1f2328; --svak: #59636e; --linje: #d8dee4; --flate: #f6f8fa;
+    --aksent: #0058a3; --gul: #fff6d6; --gulkant: #e7c66b;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--tekst); background: #fff; }
+  main { max-width: 980px; margin: 0 auto; padding: 20px 16px 60px; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 8px 0 6px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 10px; padding-top: 12px; border-top: 1px solid var(--linje); }
+  h3 { font-size: 1.05rem; margin: 24px 0 8px; }
+  p, ul, ol { margin: 0 0 12px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--aksent); }
+  .ingress { color: var(--svak); font-size: 1.02rem; }
+  .boks { background: var(--flate); border: 1px solid var(--linje); border-radius: 8px; padding: 12px 14px; margin: 14px 0; }
+  .merk { background: var(--gul); border-color: var(--gulkant); }
+  .tegn { display: inline-block; min-width: 1.2em; font-weight: 600; }
+  nav ol { columns: 2; column-gap: 24px; padding-left: 20px; margin: 0; }
+  @media (max-width: 560px) { nav ol { columns: 1; } h1 { font-size: 1.4rem; } }
+
+  .bilder { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 12px 0; }
+  figure { margin: 0; }
+  figure img { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid var(--linje); }
+  figcaption { font-size: .88rem; color: var(--svak); margin-top: 5px; }
+  .plan { border: 1px solid var(--linje); border-radius: 6px; background: #fff; padding: 6px; max-width: 760px; }
+  .plan svg { width: 100%; height: auto; display: block; }
+  .forklaring { font-size: .92rem; padding-left: 22px; margin: 8px 0; }
+  .forklaring li { margin-bottom: 2px; }
+  .tabell table { min-width: 680px; }
+
+  .tabell { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 10px 0 14px; border: 1px solid var(--linje); border-radius: 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { padding: 7px 9px; border-bottom: 1px solid var(--linje); text-align: left; vertical-align: top; }
+  th { background: var(--flate); font-weight: 600; white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  td.tall, th.tall { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  tr.sum td { font-weight: 700; background: var(--flate); }
+  td.navn { min-width: 220px; }
+  .valgfri { color: var(--svak); }
+  footer { margin-top: 48px; padding-top: 14px; border-top: 1px solid var(--linje); color: var(--svak); font-size: .86rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Hybelkjøkken med IKEA KNOXHULT</h1>
+<p class="ingress">Et billig kjøkken til hybelen i kjelleren: plan, bilder, deleliste med priser og åpne spørsmål om montering. Siden skal brukes når vi snakker om hvordan det kan monteres, hva som er alternativene og hva som mangler i bestillingen.</p>
+
+<div class="boks merk">
+  <strong>Status 19.12.2026:</strong> Ingenting er bestilt. Bildene er fra en 3D-modell av huset, ikke foto. Prisene er hentet fra ikea.no og elkjop.no 14. og 18.12.2026, uten medlemspris, og de kan ha endret seg.
+  <br><strong>Merking:</strong> <span class="tegn">✔</span> lest hos IKEA eller Elkjøp, eller målt · <span class="tegn">◐</span> regnet eller antatt av oss · <span class="tegn">?</span> ikke sjekket.
+</div>
+
+<nav class="boks" aria-label="Innhold">
+  <ol>
+    <li><a href="#kort">Kort fortalt</a></li>
+    <li><a href="#bilder">Slik blir det</a></li>
+    <li><a href="#plan">Plan og mål</a></li>
+    <li><a href="#varianter">Varianter og priser</a></li>
+    <li><a href="#deler">Deleliste med lenker</a></li>
+    <li><a href="#innbygd">Variant med innebygd ovn</a></li>
+    <li><a href="#montering">Spørsmål om montering</a></li>
+    <li><a href="#mangler">Det som mangler i bestillingen</a></li>
+    <li><a href="#forbehold">Forbehold om modellen</a></li>
+  </ol>
+</nav>
+
+<h2 id="kort">1. Kort fortalt</h2>
+<ul>
+  <li><strong>Formen:</strong> Kjøkkenet er en L, med 2,99 m langs ytterveggen og 1,22 m langs veggen mot badet. Kroken er 1,435 m dyp (målt).</li>
+  <li><strong>KNOXHULT er en enkel serie med få skap.</strong> Den har ikke skap til innebygd ovn, og ikke høyskap til kjøleskap. Derfor står komfyren og kombiskapet fritt, slik IKEA selv viser KNOXHULT. IKEA selger ikke frittstående komfyr i Norge, så komfyren er fra Elkjøp.</li>
+  <li><strong>Kummen står i hjørneskapet</strong>, langs veggen mot badet, der vannet trolig kommer fra. Oppvaskmaskinen står i nisjen i benkeskapet ved siden av.</li>
+  <li><strong>Pris:</strong> 16 420 kr uten oppvaskmaskin og 20 915 kr med. Med innebygd ovn og induksjonstopp fra IKEA i stedet for komfyren koster det 19 843 og 24 338 kr. Montering, rørlegger, elektriker og levering kommer i tillegg.</li>
+</ul>
+
+<h2 id="bilder">2. Slik blir det</h2>
+<p>Bildene er fra 3D-modellen av huset. Kjøkkenet er tegnet etter IKEAs mål og produktbilder, men er forenklet (se <a href="#forbehold">kap. 9</a>). Trykk på et bilde for å se det større.</p>
+<div class="bilder">
+  <figure><a href="bilder/rommet.jpg"><img src="bilder/rommet.jpg" width="1280" height="800" alt="Hybelstua sett mot kjøkkenkroken. Kjøkkenet står i en L langs ytterveggen og veggen mot badet" loading="lazy"></a>
+    <figcaption>Fra stua i hybelen. Kjøkkenet står i kroken mellom ytterveggen og veggen mot badet. Veggen mot gangen til venstre er tatt bort i dette forslaget.</figcaption></figure>
+  <figure><a href="bilder/oversikt-komfyr.jpg"><img src="bilder/oversikt-komfyr.jpg" width="1280" height="800" alt="Kjøkkenet med frittstående komfyr, kombiskap, oppvaskmaskin i nisjen og kum i hjørneskapet" loading="lazy"></a>
+    <figcaption>Grunnvarianten med frittstående komfyr fra Elkjøp og oppvaskmaskin.</figcaption></figure>
+  <figure><a href="bilder/forfra-komfyr.jpg"><img src="bilder/forfra-komfyr.jpg" width="1280" height="800" alt="Kjøkkenet rett forfra med komfyr" loading="lazy"></a>
+    <figcaption>Forfra. Fra venstre: hjørneskapet med kum, oppvaskmaskinen i nisjen, døra i benkeskapet, komfyren og kombiskapet. Over: veggskap 60x75 (på veggen mot badet), 120x75, og 60x60 over ventilatoren.</figcaption></figure>
+  <figure><a href="bilder/hjorne-kum.jpg"><img src="bilder/hjorne-kum.jpg" width="1280" height="800" alt="Hjørneskapet med innbyggingskum og kran, og skjøten i benkeplata" loading="lazy"></a>
+    <figcaption>Hjørnet: kummen sitter i benkeplata på hjørneskapet. Skjøten mellom de to benkeplatene er uten list.</figcaption></figure>
+  <figure><a href="bilder/oversikt-innbygd.jpg"><img src="bilder/oversikt-innbygd.jpg" width="1280" height="800" alt="Variant med innebygd ovn og induksjonstopp i et METOD-skap" loading="lazy"></a>
+    <figcaption>Varianten med innebygd ovn og induksjonstopp i et METOD-skap der komfyren sto (<a href="#innbygd">kap. 6</a>).</figcaption></figure>
+  <figure><a href="bilder/forfra-innbygd.jpg"><img src="bilder/forfra-innbygd.jpg" width="1280" height="800" alt="Variant med innebygd ovn rett forfra" loading="lazy"></a>
+    <figcaption>Samme variant forfra. METOD-skapet har egen sokkel og en egen bit benkeplate.</figcaption></figure>
+</div>
+
+<h2 id="plan">3. Plan og mål</h2>
+<p>Sett ovenfra, med nord opp. Målene er i millimeter. Overskapene er stiplet.</p>
+<div class="plan">
+<svg viewBox="2900 -2490 3960 2270" role="img" aria-label="Plantegning av kjøkkenet med mål" font-family="-apple-system, Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="skr" width="70" height="70" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="70" stroke="#8a929a" stroke-width="12"/></pattern>
+  </defs>
+  <!-- vegger -->
+  <rect x="2950" y="-500" width="3340" height="250" fill="url(#skr)" stroke="#555" stroke-width="8"/>
+  <rect x="6090" y="-2250" width="200" height="1750" fill="url(#skr)" stroke="#555" stroke-width="8"/>
+  <rect x="3150" y="-430" width="1450" height="140" fill="#fff" opacity=".85"/>
+  <text x="3180" y="-320" font-size="105" fill="#333">Yttervegg (Leca 250)</text>
+  <rect x="6115" y="-2200" width="150" height="900" fill="#fff" opacity=".85"/>
+  <text x="6225" y="-2170" font-size="105" fill="#333" transform="rotate(90 6225 -2170)">Mot badet</text>
+  <line x1="4700" y1="-1935" x2="6090" y2="-1935" stroke="#b33" stroke-width="12" stroke-dasharray="50 35"/>
+  <text x="4700" y="-1990" font-size="95" fill="#b33">Gangveggen sto her</text>
+
+  <!-- benkeskap og maskiner -->
+  <g stroke="#333" stroke-width="12">
+    <rect x="5480" y="-1720" width="610" height="1220" fill="#f3e3c3"/>
+    <rect x="4280" y="-1120" width="1200" height="620" fill="#f3e3c3"/>
+    <rect x="3680" y="-1100" width="600" height="600" fill="#e9ecef"/>
+    <rect x="3103" y="-1068" width="547" height="568" fill="#e9ecef"/>
+  </g>
+  <line x1="4880" y1="-1120" x2="4880" y2="-500" stroke="#333" stroke-width="8"/>
+  <line x1="5480" y1="-1120" x2="6090" y2="-1120" stroke="#333" stroke-width="6" stroke-dasharray="30 22"/>
+  <!-- kum og kran -->
+  <rect x="5590" y="-1650" width="400" height="460" rx="40" fill="#fff" stroke="#333" stroke-width="10"/>
+  <circle cx="6035" cy="-1420" r="38" fill="#888"/>
+  <!-- komfyr -->
+  <g fill="none" stroke="#777" stroke-width="10">
+    <circle cx="3830" cy="-660" r="85"/><circle cx="4130" cy="-660" r="70"/><circle cx="3830" cy="-940" r="70"/><circle cx="4130" cy="-940" r="85"/>
+  </g>
+  <!-- overskap og ventilator (stiplet) -->
+  <g fill="none" stroke="#0058a3" stroke-width="10" stroke-dasharray="45 28">
+    <rect x="4280" y="-838" width="1200" height="338"/>
+    <rect x="3680" y="-838" width="600" height="338"/>
+    <rect x="5752" y="-1720" width="338" height="600"/>
+  </g>
+  <rect x="3680" y="-1014" width="600" height="514" fill="none" stroke="#0058a3" stroke-width="6" stroke-dasharray="12 16"/>
+
+  <!-- numre -->
+  <g font-size="130" font-weight="700" text-anchor="middle" fill="#fff">
+    <circle cx="5680" cy="-860" r="95" fill="#0058a3"/><text x="5680" y="-815">1</text>
+    <circle cx="5180" cy="-990" r="95" fill="#0058a3"/><text x="5180" y="-945">2</text>
+    <circle cx="4580" cy="-990" r="95" fill="#0058a3"/><text x="4580" y="-945">3</text>
+    <circle cx="3980" cy="-800" r="95" fill="#0058a3"/><text x="3980" y="-755">4</text>
+    <circle cx="3376" cy="-800" r="95" fill="#0058a3"/><text x="3376" y="-755">5</text>
+    <circle cx="5790" cy="-1420" r="85" fill="#fff" stroke="#0058a3" stroke-width="12"/><text x="5790" y="-1378" font-size="115" fill="#0058a3">K</text>
+  </g>
+
+  <!-- målkjede langs ytterveggen -->
+  <g stroke="#333" stroke-width="7" font-size="115" fill="#333" text-anchor="middle">
+    <line x1="3103" y1="-2130" x2="6090" y2="-2130"/>
+    <line x1="3103" y1="-2330" x2="6090" y2="-2330"/>
+    <line x1="3103" y1="-2380" x2="3103" y2="-1110"/>
+    <line x1="3650" y1="-2170" x2="3650" y2="-1110"/>
+    <line x1="4280" y1="-2170" x2="4280" y2="-1150"/>
+    <line x1="4880" y1="-2170" x2="4880" y2="-1150"/>
+    <line x1="5480" y1="-2170" x2="5480" y2="-1760"/>
+    <line x1="6090" y1="-2380" x2="6090" y2="-2250"/>
+    <text x="3376" y="-2165" stroke="none">547</text>
+    <text x="3965" y="-2165" stroke="none">30+600</text>
+    <text x="4580" y="-2165" stroke="none">600</text>
+    <text x="5180" y="-2165" stroke="none">600</text>
+    <text x="5785" y="-2165" stroke="none">610</text>
+    <text x="4596" y="-2360" stroke="none">2 987</text>
+  </g>
+  <!-- målkjede langs badveggen -->
+  <g stroke="#333" stroke-width="7" font-size="115" fill="#333" text-anchor="middle">
+    <line x1="6470" y1="-500" x2="6470" y2="-1935"/>
+    <line x1="6300" y1="-500" x2="6520" y2="-500"/><line x1="6300" y1="-1120" x2="6520" y2="-1120"/>
+    <line x1="6300" y1="-1720" x2="6520" y2="-1720"/><line x1="6300" y1="-1935" x2="6520" y2="-1935"/>
+    <text x="6600" y="-810" stroke="none" transform="rotate(90 6600 -810)">620</text>
+    <text x="6600" y="-1420" stroke="none" transform="rotate(90 6600 -1420)">600</text>
+    <text x="6600" y="-1828" stroke="none" font-size="90" transform="rotate(90 6600 -1828)">215</text>
+    <line x1="6720" y1="-500" x2="6720" y2="-1935"/>
+    <line x1="6690" y1="-500" x2="6750" y2="-500"/><line x1="6690" y1="-1935" x2="6750" y2="-1935"/>
+    <text x="6745" y="-1217" stroke="none" transform="rotate(90 6745 -1217)">1 435</text>
+  </g>
+</svg>
+</div>
+<ol class="forklaring">
+  <li>Hjørneskap med benkeplate. K er kummen, og den grå prikken er kranen.</li>
+  <li>Nisjen med oppvaskmaskinen.</li>
+  <li>Døra i benkeskapet.</li>
+  <li>Komfyren, eller METOD-skapet med innebygd ovn.</li>
+  <li>Kombiskapet.</li>
+</ol>
+<p style="font-size:.88rem;color:var(--svak)">Blå stiplet strek er overskap og ventilator. Den røde streken er der veggen mot gangen sto. Målene langs ytterveggen (øverst) er bredden på skap og maskiner, og 30 er lufta mellom kombiskapet og komfyren. Langs veggen mot badet er 620 delen som ligger bak skapene langs ytterveggen, og 600 er armen med døra og kummen. Kroken er 1 435 mm fra ytterveggen til der veggen mot gangen sto (målt). Lengden langs ytterveggen er ikke målt: den er tatt fra 3D-modellen (◐). Skapene er 610 mm dype, og med benkeplata og fronter er det ca. 620 mm (◐). Det er 215 mm fra enden av hjørneskapet til linja der gangveggen sto.</p>
+
+<h3>Høyder og plassering</h3>
+<div class="tabell"><table>
+  <tr><th>Del</th><th>Plass</th><th class="tall">Dybde (skap / med plate)</th><th>Høyde</th><th>Merknad</th></tr>
+  <tr><td>1 Hjørneskap 100x91 med benkeplate 122 cm</td><td>Langs veggen mot badet, 1 220 mm fra ytterveggen</td><td class="tall">610 / 620</td><td>Benkeplate 910</td><td>Den blinde delen (ca. 40 cm) står bak benkeskapet langs ytterveggen. Døra (60 cm) vender ut i rommet. Kummen sitter midt over døra.</td></tr>
+  <tr><td>2–3 Benkeskap med dør og nisje 120 cm</td><td>Langs ytterveggen, inntil hjørneskapet</td><td class="tall">610 / 620</td><td>910</td><td>Nisjen (60 cm) står mot hjørnet, nær kummen. Døra står mot komfyren.</td></tr>
+  <tr><td>4 Komfyr 60 cm</td><td>Langs ytterveggen</td><td class="tall">600</td><td>900–930</td><td>Justerbar høyde, så den kan stå i flukt med plata (✔ produktsiden).</td></tr>
+  <tr><td>5 Kombiskap</td><td>Ytterst langs ytterveggen</td><td class="tall">568</td><td>1 773</td><td>30 mm luft mot komfyren (◐). Kravet til luft er ikke sjekket (?).</td></tr>
+  <tr><td>Veggskap 120x75</td><td>Over benkeskapet</td><td class="tall">310</td><td>1 550–2 300</td><td>84 mm under himlingen (◐). Himlingen er 2 384 mm over gulvet.</td></tr>
+  <tr><td>Veggskap 60x60 og ventilator</td><td>Over komfyren</td><td class="tall">310 / 510</td><td>Skap 1 700–2 300, ventilator ca. 1 570–1 700</td><td>Ca. 660 mm fra komfyren til ventilatoren (◐). Minsteavstanden er ikke sjekket (?).</td></tr>
+  <tr><td>Veggskap 60x75</td><td>På veggen mot badet, over kummen</td><td class="tall">310</td><td>1 550–2 300</td><td>◐</td></tr>
+</table></div>
+
+<h2 id="varianter">4. Varianter og priser</h2>
+<p>Prisene er i hele kroner med mva. Alle summene har med lokket til kummen (95 kr). De to innebygde variantene har også en monteringsskinne til METOD-skapet (249 kr).</p>
+<div class="tabell"><table>
+  <tr><th>Variant</th><th>Komfyr eller ovn og topp</th><th class="tall">Uten oppvask&shy;maskin</th><th class="tall">Med oppvask&shy;maskin</th></tr>
+  <tr><td><strong>Grunnvarianten</strong> (bildene øverst)</td><td>Frittstående komfyr fra Elkjøp, 3 995 kr</td><td class="tall">16 420</td><td class="tall">20 915</td></tr>
+  <tr><td><strong>Innebygd ovn og koketopp</strong> (<a href="#innbygd">kap. 6</a>)</td><td>METOD-skap med LAGAN-ovn og VILSTA induksjon. Alt fra IKEA</td><td class="tall">19 843</td><td class="tall">24 338</td></tr>
+  <tr><td>Innebygd, med oppvaskmaskin 45 cm</td><td>Som over, men integrert oppvaskmaskin 45 cm med front i nisjen</td><td class="tall">19 843</td><td class="tall">24 553</td></tr>
+</table></div>
+<ul>
+  <li>Med <strong>hvit LAGAN-ovn</strong> (2 150 kr) i stedet for den i stål (1 040 kr, salg så langt lageret rekker) blir de innebygde variantene 1 110 kr dyrere.</li>
+  <li>Oppvaskmaskinen er <strong>LAGAN frittstående 60 cm</strong>, 4 495 kr. Uten den står nisjen åpen, og den kan brukes til avfall eller en maskin senere.</li>
+  <li>Variant 3: IKEA har ingen frittstående oppvaskmaskin på 45 cm. Den integrerte trenger 84–88 cm åpning (✔), og under KNOXHULT-plata er det ca. 881 mm (◐). Da blir det også en åpen spalte på ca. 13 cm ved siden av maskinen. Varianten er bare regnet på, ikke tegnet.</li>
+</ul>
+
+<h2 id="deler">5. Deleliste for grunnvarianten</h2>
+<p>Alt er hvitt. Lenkene går til produktsidene. Prisene er fra 14.12.2026, og lokket fra 18.12.2026.</p>
+<div class="tabell"><table>
+  <tr><th>Vare</th><th>Art.nr.</th><th class="tall">Ant.</th><th class="tall">Pris</th><th class="tall">Sum</th></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/knoxhult-benkehjorneskap-hvit-00486129/">KNOXHULT benkehjørneskap, 100x91 cm</a>, med benkeplate 122 cm. Hylleplate, ingen karusell</td><td>004.861.29</td><td class="tall">1</td><td class="tall">1 825</td><td class="tall">1 825</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/knoxhult-benkeskap-med-dor-og-nisje-hvit-60604078/">KNOXHULT benkeskap med dør og nisje, 120x61x91 cm</a>, med benkeplate 122 cm</td><td>606.040.78</td><td class="tall">1</td><td class="tall">1 395</td><td class="tall">1 395</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/knoxhult-veggskap-med-dorer-hvit-90326792/">KNOXHULT veggskap med dører, 120x75 cm</a></td><td>903.267.92</td><td class="tall">1</td><td class="tall">1 195</td><td class="tall">1 195</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/knoxhult-veggskap-m-dor-hvit-40496310/">KNOXHULT veggskap med dør, 60x75 cm</a></td><td>404.963.10</td><td class="tall">1</td><td class="tall">595</td><td class="tall">595</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/knoxhult-veggskap-m-dor-hvit-10326791/">KNOXHULT veggskap med dør, 60x60 cm</a> (over ventilatoren)</td><td>103.267.91</td><td class="tall">1</td><td class="tall">495</td><td class="tall">495</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/gubbarp-handtak-hvit-00336432/">GUBBARP håndtak, 116 mm</a> (2 i pakken, 6 dører)</td><td>003.364.32</td><td class="tall">3</td><td class="tall">15</td><td class="tall">45</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/fyndig-innbyggingskum-1-kum-rustfritt-stal-s59158003/">FYNDIG innbyggingskum, rustfritt stål, 46x40 cm</a>. Vannlås med tilkobling til oppvaskmaskin følger med</td><td>591.580.03</td><td class="tall">1</td><td class="tall">650</td><td class="tall">650</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/lillviken-lokk-20317852/">LILLVIKEN lokk</a> til bunnventilen i kummen</td><td>203.178.52</td><td class="tall">1</td><td class="tall">95</td><td class="tall">95</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/lagan-blandebatteri-til-kjokken-1-greps-forkrommet-10085027/">LAGAN blandebatteri, 1-greps, forkrommet</a></td><td>100.850.27</td><td class="tall">1</td><td class="tall">495</td><td class="tall">495</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/lagan-veggmontert-ventilator-hvit-50401383/">LAGAN veggmontert ventilator, 60 cm</a></td><td>504.013.83</td><td class="tall">1</td><td class="tall">695</td><td class="tall">695</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/nyttig-fil-900-kullfilter-60401957/">NYTTIG FIL 900 kullfilter</a> (lufta går tilbake i rommet, ingen kanal ut)</td><td>604.019.57</td><td class="tall">1</td><td class="tall">445</td><td class="tall">445</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/lagan-kjol-fryseskap-frittstaende-hvit-00571293/">LAGAN kjøl/fryseskap, frittstående</a>, 54,7 × 56,8 × 177,3 cm</td><td>005.712.93</td><td class="tall">1</td><td class="tall">4 495</td><td class="tall">4 495</td></tr>
+  <tr><td class="navn"><a href="https://www.elkjop.no/product/hvitevarer/komfyr-stekeovn/komfyr/logik-stopejernskomfyr-lf60ew19n-60cm/15241">Logik LF60EW19N komfyr, 60 cm</a> (Elkjøp, ikke IKEA)</td><td>Elkjøp 15241</td><td class="tall">1</td><td class="tall">3 995</td><td class="tall">3 995</td></tr>
+  <tr class="sum"><td>Sum uten oppvaskmaskin</td><td></td><td></td><td></td><td class="tall">16 420</td></tr>
+  <tr class="valgfri"><td class="navn"><a href="https://www.ikea.com/no/no/p/lagan-frittstaende-oppvaskmaskin-hvit-70576744/">LAGAN frittstående oppvaskmaskin, 60 cm</a> (valgfri)</td><td>705.767.44</td><td class="tall">1</td><td class="tall">4 495</td><td class="tall">4 495</td></tr>
+  <tr class="sum"><td>Sum med oppvaskmaskin</td><td></td><td></td><td></td><td class="tall">20 915</td></tr>
+</table></div>
+<p>Benkeplatene følger med skapene. De er eikemønstret laminat, og tykkelsen står ikke på produktsidene (?).</p>
+
+<h2 id="innbygd">6. Variant med innebygd ovn og koketopp</h2>
+<p>KNOXHULT har ikke skap til innebygd ovn. Ovnen må derfor stå i et METOD-skap der komfyren ellers ville stått, og resten er likt. Komfyren (3 995 kr) går ut, og disse delene kommer i stedet (prisene er fra 18.12.2026):</p>
+<div class="tabell"><table>
+  <tr><th>Vare</th><th>Art.nr.</th><th class="tall">Ant.</th><th class="tall">Pris</th><th class="tall">Sum</th></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/metod-maximera-benkeskap-f-platetopp-ovn-m-skuff-hvit-vallstena-hvit-s89506826/">METOD/MAXIMERA benkeskap for platetopp og ovn, med skuff, 60x60 cm</a>. Ovnsbeslag, lav skuff og to VALLSTENA-fronter 60x10 følger med</td><td>895.068.26</td><td class="tall">1</td><td class="tall">1 679</td><td class="tall">1 679</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/metod-bein-til-skap-70556067/">METOD bein til skap, 8 cm</a> (2 i pakken)</td><td>705.560.67</td><td class="tall">2</td><td class="tall">75</td><td class="tall">150</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/foerbaettra-sokkelfront-hvit-40327505/">FÖRBÄTTRA sokkelfront, 220x8 cm</a> (kappes til 60 cm)</td><td>403.275.05</td><td class="tall">1</td><td class="tall">395</td><td class="tall">395</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/ekbacken-benkeplate-lys-eikemonstret-laminat-30633807/">EKBACKEN benkeplate, lys eik laminat, 186 × 63,5 × 2,8 cm</a> (kappes til 60 cm)</td><td>306.338.07</td><td class="tall">1</td><td class="tall">895</td><td class="tall">895</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/lagan-ovn-rustfritt-stal-90547915/">LAGAN ovn, rustfritt stål</a> (salg, minst 10 A)</td><td>905.479.15</td><td class="tall">1</td><td class="tall">1 040</td><td class="tall">1 040</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/vilsta-induksjonstopp-ikea-300-svart-90557725/">VILSTA induksjonstopp, 59 × 52 cm</a>, utskjæring 56 × 49 cm, 1 × 25 A, fast tilkobling</td><td>905.577.25</td><td class="tall">1</td><td class="tall">2 995</td><td class="tall">2 995</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/gubbarp-handtak-hvit-00336432/">GUBBARP håndtak</a> (én pakke til, til skuffen)</td><td>003.364.32</td><td class="tall">1</td><td class="tall">15</td><td class="tall">15</td></tr>
+  <tr><td class="navn"><a href="https://www.ikea.com/no/no/p/metod-monteringsskinne-galvanisert-60205664/">METOD monteringsskinne, 200 cm</a> (kappes til 60 cm, skapet henges på den)</td><td>602.056.64</td><td class="tall">1</td><td class="tall">249</td><td class="tall">249</td></tr>
+  <tr class="sum"><td>I tillegg til grunnvarianten uten komfyr</td><td></td><td></td><td></td><td class="tall">7 418</td></tr>
+</table></div>
+<ul>
+  <li>METOD-skroget er 80 cm høyt. På bein på 82 mm blir plata 910 mm, som KNOXHULT (◐: tykkelsen på KNOXHULT-plata er anslått).</li>
+  <li>METOD-frontene står ca. 24 mm foran KNOXHULT-frontene, og plata står ca. 25 mm foran (◐).</li>
+  <li>Biten med EKBACKEN-plate får en annen eikefarge enn KNOXHULT-platene, og det blir to skjøter.</li>
+  <li>Elektrikeren må legge en kurs på 25 A til koketoppen og en kurs på minst 10 A til ovnen (✔ produktsidene).</li>
+</ul>
+
+<h2 id="montering">7. Spørsmål om montering</h2>
+<p>Dette er det vi ikke vet, eller ikke har sjekket, og som en snekker bør se på.</p>
+<ol>
+  <li><strong>Nisjeskapet er speilvendt i forhold til IKEAs bilde.</strong> Vi vil ha nisjen mot hjørnet og døra mot komfyren. Monteringsanvisningen (AA-2555089, s. 9) viser begge variantene, og produktsiden sier at døra kan henges til begge sider (✔). Sidene etter valget har vi ikke lest.</li>
+  <li><strong>Hjørneskapet er også speilvendt</strong> i forhold til IKEAs bilde. Anvisningen (AA-2230092, s. 11) har «hjørne til venstre» og «hjørne til høyre» (✔). Blir den blinde delen og døra riktig når skapet står langs veggen mot badet og den blinde delen går inn bak benkeskapet?</li>
+  <li><strong>Utskjæring for kummen i benkeplata.</strong> FYNDIG trenger en utskjæring på 38 × 44 cm og en plate på 2,8–4,0 cm (✔). Tykkelsen på KNOXHULT-plata står ikke hos IKEA. Vi har anslått 29 mm (?). Utskjæringen ligger ca. 70 mm fra forkanten og ca. 80 mm fra enden av plata (◐). IKEA oppgir ikke minsteavstanden (?). Snittkantene skal tettes med silikon (✔ anvisningen), og ligger en skinne i skapet under, skal den sages bort med 5 mm klaring (✔).</li>
+  <li><strong>Kum i hjørneskapet.</strong> Produktsiden til hjørneskapet sier ikke at det kan ha kum. Det gjør produktsiden til nisjeskapet (✔). Går det an, og hvordan blir det med rør og vannlås bak døra?</li>
+  <li><strong>METOD-skap ved siden av KNOXHULT</strong> (varianten med innebygd ovn): høyden på bein (82 mm), sokkelen (METOD 8 cm, KNOXHULT ca. 6 cm, ◐), frontene som står 24 mm lenger ut, og skjøtene i plata. Et alternativ er å trekke KNOXHULT-skapene 24 mm ut fra veggen, men det har vi ikke regnet på.</li>
+  <li><strong>Avstanden fra koketoppen til ventilatoren</strong> er ca. 655–660 mm i planen (◐). Minsteavstanden i anvisningen til LAGAN-ventilatoren er ikke sjekket (?). Ventilatoren henger under et veggskap på 60x60.</li>
+  <li><strong>Feste for overskapene.</strong> Ytterveggen er grunnmur i Leca 250 fra 1983 (✔ tegningene). Om den har påforing innvendig, og hvor tykk den er, vet vi ikke (?). Veggen mot badet er en nyere innervegg, og hva den er bygd av, vet vi ikke (?).</li>
+  <li><strong>Avløp fra oppvaskmaskinen.</strong> Det er ca. 1 m fra nisjen til vannlåsen under kummen (◐). Er slangen lang nok?</li>
+  <li><strong>Luft rundt kombiskapet.</strong> Det er 30 mm mellom kombiskapet og komfyren (◐). Kravet i bruksanvisningen er ikke sjekket (?).</li>
+  <li><strong>Overgangen mellom benkeplatene.</strong> De to platene møtes uten skjøteliste. Hvordan skjøter man best?</li>
+  <li><strong>Veggen mot gangen.</strong> Bildene viser kjøkkenet med veggen mot gangen tatt bort. Kjøkkenet får også plass med veggen: det er 215 mm fra hjørneskapet til der den står.</li>
+</ol>
+
+<h2 id="mangler">8. Det som mangler i bestillingen</h2>
+<p>Dette er ikke med i prisene over:</p>
+<ul>
+  <li><strong>Montering</strong> av skap, benkeplater, kum og hvitevarer. Vi har ikke hentet en pris for montering av KNOXHULT (?).</li>
+  <li><strong>Levering</strong> fra IKEA og Elkjøp. Prisen er ikke sjekket.</li>
+  <li><strong>Rørlegger:</strong> vann og avløp til kummen, og tilkobling av oppvaskmaskinen.</li>
+  <li><strong>Elektriker:</strong> egen kurs til komfyren og komfyrvakt (krav ved ny installasjon), og stikkontakter til kombiskap, oppvaskmaskin og ventilator. Med innebygd ovn: en kurs på 25 A til koketoppen og en på minst 10 A til ovnen.</li>
+  <li><strong>Silikon</strong> til snittkantene rundt kummen (og koketoppen i den innebygde varianten).</li>
+  <li><strong>Beskyttelse under kummen.</strong> IKEA selger hyllebeskytter og forseglingssett til METOD-kumskap. Vi har ikke sjekket om de passer i KNOXHULT.</li>
+  <li><strong>Vegg bak benken</strong>, som veggplate eller fliser. Lys under overskapene, list mot veggen og sideplate ved kombiskapet er heller ikke med.</li>
+  <li><strong>Kanal ut for ventilatoren.</strong> Ventilatoren går på kullfilter, så lufta går tilbake i rommet. En kanal ut (NYTTIG TUB 125, 325 kr) og hull i veggen er ikke med.</li>
+  <li><strong>Innredning i skap og skuffer.</strong></li>
+</ul>
+
+<h2 id="forbehold">9. Forbehold om modellen</h2>
+<ul>
+  <li><strong>Bildene er tegnet, ikke fotografert.</strong> Skapene er tegnet etter IKEAs mål og produktbilder. Hjørneskapet og nisjeskapet er speilvendt i forhold til IKEAs bilder, slik planen har dem.</li>
+  <li><strong>Forenklinger i tegningen:</strong> Oppvaskmaskinen er tegnet 578 mm bred, mens IKEA oppgir 60 cm. Ventilatoren er tegnet som en rett kasse, mens den ekte har skrå front. Veggskapene er tegnet med håndtak, mens IKEAs bilder viser dem uten.</li>
+  <li><strong>Mål i rommet:</strong> Dybden i kroken (1 435 mm) er målt. Lengden langs ytterveggen og høyden til himlingen er fra 3D-modellen og ikke målt på stedet (◐).</li>
+  <li><strong>Vann og avløp:</strong> Vi har antatt at vannet kommer fra badet, på den andre siden av veggen (◐).</li>
+</ul>
+
+<footer>
+  Laget 19.12.2026 fra 3D-modellen og prisnotatene våre. Bildene er fra modellen. Produktbildene ligger hos IKEA og Elkjøp: følg lenkene.
+</footer>
+
+</main>
+</body>
+</html>
